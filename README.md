@@ -1,5 +1,5 @@
-- 👋 Hi, I’m @OeTeJr
-- 👀 Mit mein Opel Astra gehts über alle Berge.
+- 👋 Hi, Ich bin OeTeJr.
+- 👀 Mit meinen Opel Astra gehts über alle Berge.
 - 🌱 Derzeit schreibe ich viel mit Python.
 - 🌍 Wenn mehr erfahren willst: [Schau mal hier rein!](oetejunior.de)
 
